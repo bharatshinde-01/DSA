@@ -6,15 +6,15 @@ int main() {
     for( int i = 1 ; i <= n ; i ++){ // outer loop for printing lines 
 
         for(int j = 1; j <= n - i ; j++){
-            cout<<"*";
+            cout<<"*";                  // print spacesss 
         }
 
-        for(int l = 1; l <= i; l++){
-            cout<<l;
+        for(int l = 1; l < i; l++){
+            cout<<l;                    // print first triangle
         }
 
-        for(int j = i; j > 1; j--){
-            cout<<j;
+        for(int j = i; j >= 1; j--){
+            cout<<j;                    // print second triangle in backword 
         }
         cout<<endl;
 
