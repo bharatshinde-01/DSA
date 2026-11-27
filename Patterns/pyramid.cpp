@@ -3,7 +3,7 @@ using namespace std;
 
 int main() {
     int n = 4;
-    for( int i = 1 ; i <= n ; i ++){ // outer loop for printing lines 
+    for( int i = 1 ; i <= n ; i +uu+){ // outer loop for printing lines 
 
         for(int j = 1; j <= n - i ; j++){
             cout<<"*";                  // print spacesss 
